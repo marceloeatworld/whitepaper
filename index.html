@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Bitcoin Whitepaper - A Peer-to-Peer Electronic Cash System | Satoshi Nakamoto</title>
+    <meta name="title" content="Bitcoin Whitepaper - A Peer-to-Peer Electronic Cash System | Satoshi Nakamoto">
+    <meta name="description" content="Read the original Bitcoin whitepaper published by Satoshi Nakamoto on October 31, 2008. Discover the foundational document that introduced the world's first decentralized cryptocurrency and blockchain technology.">
+    <meta name="keywords" content="bitcoin, whitepaper, satoshi nakamoto, cryptocurrency, blockchain, peer-to-peer, electronic cash, decentralized, crypto, bitcoin pdf, bitcoin paper, btc">
+    <meta name="author" content="Satoshi Nakamoto">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://btcpaper.org/">
+
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="en" href="https://btcpaper.org/">
+    <link rel="alternate" hreflang="fr" href="https://btcpaper.org/?lang=fr">
+    <link rel="alternate" hreflang="pt" href="https://btcpaper.org/?lang=pt">
+    <link rel="alternate" hreflang="x-default" href="https://btcpaper.org/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://btcpaper.org/">
+    <meta property="og:title" content="Bitcoin Whitepaper - A Peer-to-Peer Electronic Cash System">
+    <meta property="og:description" content="Read the original Bitcoin whitepaper by Satoshi Nakamoto. The foundational document that introduced decentralized cryptocurrency to the world.">
+    <meta property="og:image" content="https://btcpaper.org/bitcoin-og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:site_name" content="BTC Paper">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://btcpaper.org/">
+    <meta name="twitter:title" content="Bitcoin Whitepaper - A Peer-to-Peer Electronic Cash System">
+    <meta name="twitter:description" content="Read the original Bitcoin whitepaper by Satoshi Nakamoto. The foundational document that introduced decentralized cryptocurrency to the world.">
+    <meta name="twitter:image" content="https://btcpaper.org/bitcoin-og-image.jpg">
+    <meta name="twitter:creator" content="@bitcoin">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#f7931a">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Translations -->
+    <script src="translations.js"></script>
+
+    <!-- Structured Data - JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "author": {
+        "@type": "Person",
+        "name": "Satoshi Nakamoto"
+      },
+      "datePublished": "2008-10-31",
+      "description": "A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution.",
+      "inLanguage": "en",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Cryptocurrency"
+        },
+        {
+          "@type": "Thing",
+          "name": "Blockchain"
+        },
+        {
+          "@type": "Thing",
+          "name": "Decentralization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cryptography"
+        }
+      ],
+      "keywords": "bitcoin, cryptocurrency, blockchain, peer-to-peer, decentralization, cryptography, digital currency",
+      "publisher": {
+        "@type": "Organization",
+        "name": "BTC Paper",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://btcpaper.org/bitcoin-logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://btcpaper.org/"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "BTC Paper",
+      "url": "https://btcpaper.org/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://btcpaper.org/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://btcpaper.org/"
+      }]
+    }
+    </script>
+</head>
+<body>
+    <div class="background-pattern"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="16" fill="#F7931A"/>
+                    <path d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.113-.92-.22-1.385-.326l.695-2.783L15.596 6l-.708 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.533 2.147-4.148.986-5.32.695l.95-3.805c1.172.293 4.929.872 4.37 3.11zm.535-5.569c-.487 1.953-3.495.96-4.47.717l.86-3.45c.975.243 4.118.696 3.61 2.733z" fill="white"/>
+                </svg>
+                <span>Bitcoin Whitepaper</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+                <a href="#read" class="nav-link" data-i18n="navRead">Read</a>
+                <a href="#concepts" class="nav-link" data-i18n="navConcepts">Key Concepts</a>
+                <div class="lang-toggle">
+                    <button class="lang-btn active" data-lang="en" onclick="translatePage('en')">EN</button>
+                    <button class="lang-btn" data-lang="fr" onclick="translatePage('fr')">FR</button>
+                    <button class="lang-btn" data-lang="pt" onclick="translatePage('pt')">PT</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-i18n="heroBadge">Revolutionary Technology</div>
+                <h1 class="hero-title" data-i18n="heroTitle">Bitcoin: A Peer-to-Peer Electronic Cash System</h1>
+                <p class="hero-author"><span data-i18n="heroAuthor">By</span> <span class="highlight">Satoshi Nakamoto</span></p>
+                <p class="hero-date" data-i18n="heroDate">October 31, 2008</p>
+                <div class="hero-actions">
+                    <a href="#read" class="btn btn-primary" data-i18n="heroReadBtn">Read Now</a>
+                    <a href="bitcoin.pdf" download class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="intro-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label" data-i18n="aboutLabel">Introduction</span>
+                    <h2 data-i18n="aboutTitle">About the Whitepaper</h2>
+                </div>
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <p class="lead" data-i18n="aboutLead">
+                            The Bitcoin whitepaper, published in 2008 by the pseudonymous Satoshi Nakamoto,
+                            is the foundational document that introduced the world's first decentralized cryptocurrency.
+                        </p>
+                        <p data-i18n="aboutText">
+                            This revolutionary paper presents an electronic payment system based on cryptographic
+                            proof rather than trust in third parties, enabling any two willing parties to transact
+                            directly without the need for a trusted intermediary.
+                        </p>
+                    </div>
+                    <div class="intro-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label" data-i18n="statPages">Pages</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="years-since">17</div>
+                            <div class="stat-label" data-i18n="statYears">Years</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label" data-i18n="statImpact">Impact</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label" data-i18n="historyLabel">Historical Context</span>
+                    <h2 data-i18n="historyTitle">A Vision Over a Century in the Making</h2>
+                </div>
+                <div class="history-content">
+                    <div class="history-text">
+                        <h3 data-i18n="historySubtitle">Henry Ford's Prophetic Vision</h3>
+                        <p class="history-lead" data-i18n="historyLead">
+                            Over 100 years ago, Henry Ford predicted that an "energy currency" would replace gold
+                            and stop wars. This vision has now materialized as Bitcoin.
+                        </p>
+                        <p data-i18n="historyP1">
+                            In a 1921 article in the New York Tribune, Ford proposed a revolutionary idea: a currency
+                            backed by energy rather than gold. He envisioned a monetary system where the unit of exchange
+                            would be based on the universal constant of energy, making it impossible for any single nation
+                            to control or manipulate.
+                        </p>
+                        <blockquote class="ford-quote">
+                            <span data-i18n="fordQuote"><span data-i18n="fordQuote">"Under the energy currency system the standard would be a certain amount of energy exerted
+                            for one hour that would be equal to one dollar. It's simply a case of thinking and calculating
+                            in terms different from those laid down to us by the international banking group."
+                            <cite data-i18n="fordQuoteCite">— Henry Ford, 1921</span></cite>
+                        </blockquote>
+                        <p data-i18n="historyP2">
+                            Ford believed this system would eliminate the power of bankers to control the world's money
+                            supply and prevent wars fought over gold reserves. His vision was remarkably prescient of
+                            Bitcoin's proof-of-work mechanism, where computational energy secures the network and creates
+                            new currency.
+                        </p>
+                        <div class="history-connection">
+                            <h4 data-i18n="historyConnectionTitle">The Bitcoin Connection</h4>
+                            <p data-i18n="historyConnectionText">
+                                Bitcoin realizes Ford's vision through its proof-of-work mining process, where electrical
+                                energy is converted into digital currency. This creates a direct link between energy
+                                expenditure and monetary value, exactly as Ford envisioned a century ago.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="history-image">
+                        <div class="image-wrapper">
+                            <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">
+                                <img src="ford_energy.png" alt="New York Tribune 1921 - Ford Would Replace Gold With Energy Currency" loading="lazy">
+                            </a>
+                            <div class="image-caption">
+                                <p><strong data-i18n="imageCaption1">New York Tribune, December 4, 1921</strong></p>
+                                <p data-i18n="imageCaption2">"Ford Would Replace Gold With Currency Based on Energy"</p>
+                                <p class="source-link">
+                                    <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">
+                                        <span data-i18n="imageSource"><span data-i18n="imageSource">View original at Library of Congress →</span></span>
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">1921</div>
+                                <div class="timeline-desc" data-i18n="timeline1">Ford proposes energy currency</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2008</div>
+                                <div class="timeline-desc" data-i18n="timeline2">Bitcoin whitepaper published</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2009</div>
+                                <div class="timeline-desc" data-i18n="timeline3">Bitcoin network launched</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="read" class="pdf-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label" data-i18n="pdfLabel">Document</span>
+                    <h2 data-i18n="pdfTitle">Read the Original Paper</h2>
+                </div>
+                <div class="pdf-wrapper">
+                    <div class="pdf-toolbar">
+                        <div class="pdf-info">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            <span class="pdf-filename">bitcoin.pdf</span>
+                            <span class="pdf-size">184 KB</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <a href="bitcoin.pdf" download class="tool-btn" title="Download">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" class="tool-btn" title="Open in new tab">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="pdf-viewer-container">
+                        <iframe
+                            src="bitcoin.pdf"
+                            width="100%"
+                            height="900px"
+                            title="Bitcoin Whitepaper"
+                            class="pdf-iframe">
+                        </iframe>
+                        <div class="pdf-fallback">
+                            <p><span data-i18n="pdfFallback">Unable to display PDF?</span> <a href="bitcoin.pdf" target="_blank"><span data-i18n="pdfFallbackLink">Open it directly</span></a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="concepts" class="concepts-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label" data-i18n="conceptsLabel">Core Ideas</span>
+                    <h2 data-i18n="conceptsTitle">Key Concepts</h2>
+                </div>
+                <div class="concepts-grid">
+                    <div class="concept-card">
+                        <div class="concept-number">01</div>
+                        <h3 data-i18n="concept1Title">Decentralization</h3>
+                        <p data-i18n="concept1Text">A distributed network with no central authority, maintained by peers worldwide through consensus.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept1Tag">Network</span>
+                        </div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">02</div>
+                        <h3 data-i18n="concept2Title">Blockchain</h3>
+                        <p data-i18n="concept2Text">An immutable chain of transaction blocks, secured through cryptographic proof-of-work.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept2Tag">Data Structure</span>
+                        </div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">03</div>
+                        <h3 data-i18n="concept3Title">P2P Transactions</h3>
+                        <p data-i18n="concept3Text">Direct value transfers between users without intermediaries or trusted third parties.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept3Tag">Payment System</span>
+                        </div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">04</div>
+                        <h3 data-i18n="concept4Title">Proof of Work</h3>
+                        <p data-i18n="concept4Text">Consensus mechanism based on computational power, securing the network against attacks.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept4Tag">Security</span>
+                        </div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">05</div>
+                        <h3 data-i18n="concept5Title">Cryptographic Security</h3>
+                        <p data-i18n="concept5Text">Mathematical algorithms ensuring transaction authenticity and preventing double-spending.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept5Tag">Cryptography</span>
+                        </div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">06</div>
+                        <h3 data-i18n="concept6Title">Digital Scarcity</h3>
+                        <p data-i18n="concept6Text">Limited supply of 21 million coins, creating programmatic scarcity in the digital realm.</p>
+                        <div class="concept-footer">
+                            <span class="concept-tag" data-i18n="concept6Tag">Economics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <blockquote class="bitcoin-quote">
+                    <p><span data-i18n="satoshiQuote">"What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party."</span></p>
+                    <cite data-i18n="satoshiQuoteCite">— Satoshi Nakamoto, Bitcoin Whitepaper</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 data-i18n="footerTitle">Bitcoin Whitepaper</h3>
+                    <p data-i18n="footerText">Original document published by Satoshi Nakamoto on October 31, 2008</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://bitcoin.org" target="_blank" rel="noopener">Bitcoin.org</a>
+                    <a href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener">GitHub</a>
+                    <a href="bitcoin.pdf" download><span data-i18n="heroDownloadBtn">Download PDF</span></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footerCopyright">The Bitcoin whitepaper is available in the public domain.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

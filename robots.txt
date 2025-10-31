@@ -1,0 +1,14 @@
+# robots.txt for BTC Paper
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private directories if any
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemaps
+Sitemap: https://btcpaper.org/sitemap.xml
+
+# Crawl-delay (optional, for rate limiting)
+# Crawl-delay: 10
