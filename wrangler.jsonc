@@ -1,0 +1,19 @@
+{
+  "name": "btcpaper",
+  "compatibility_date": "2025-12-21",
+
+  "assets": {
+    "directory": "./public"
+  },
+
+  "routes": [
+    {
+      "pattern": "btcpaper.org",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.btcpaper.org",
+      "custom_domain": true
+    }
+  ]
+}
