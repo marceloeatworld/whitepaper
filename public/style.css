@@ -986,3 +986,232 @@ footer {
         justify-content: center;
     }
 }
+
+/* Language toggle links */
+.lang-btn {
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.logo {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Section intro */
+.section-intro {
+    max-width: 640px;
+    margin: 16px auto 0;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+/* Abstract Section */
+.abstract-section {
+    background-color: var(--background-alt);
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.abstract-quote {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px 48px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.abstract-quote p {
+    font-size: 1.1rem;
+    line-height: 1.85;
+    color: var(--text-color);
+}
+
+.abstract-quote cite {
+    display: block;
+    margin-top: 20px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+/* Contents Section */
+.contents-list {
+    list-style: none;
+    counter-reset: toc;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contents-list li {
+    counter-increment: toc;
+    position: relative;
+    padding: 20px 24px 20px 72px;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contents-list li:hover {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.contents-list li::before {
+    content: counter(toc, decimal-leading-zero);
+    position: absolute;
+    left: 24px;
+    top: 20px;
+    font-family: 'Fira Code', monospace;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+.contents-list h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 6px;
+}
+
+.contents-list p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* FAQ Section */
+.faq-section {
+    background-color: var(--background-alt);
+}
+
+.faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 0 24px;
+    transition: border-color 0.3s ease;
+}
+
+.faq-item[open] {
+    border-color: var(--primary-color);
+}
+
+.faq-item summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 20px 32px 20px 0;
+    position: relative;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--primary-color);
+}
+
+.faq-item[open] summary::after {
+    content: '\2212';
+}
+
+.faq-item h3 {
+    display: inline;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.faq-item p {
+    padding: 0 0 20px;
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+/* Footer language links */
+.footer-langs {
+    margin-top: 12px;
+}
+
+.footer-langs a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+}
+
+.footer-langs a:hover {
+    color: var(--primary-color);
+}
+
+/* 404 page */
+.not-found {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.not-found-code {
+    font-family: 'Fira Code', monospace;
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1;
+}
+
+.not-found h1 {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    margin: 16px 0 24px;
+}
+
+.not-found p {
+    color: var(--text-light);
+    margin-bottom: 8px;
+}
+
+.not-found a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .contents-list {
+        grid-template-columns: 1fr;
+    }
+
+    .abstract-quote {
+        padding: 28px 24px;
+    }
+
+    .abstract-quote p {
+        font-size: 1rem;
+    }
+}

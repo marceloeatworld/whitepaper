@@ -1,72 +1,61 @@
-// Calculate years since Bitcoin whitepaper (October 31, 2008)
-function updateYearsSince() {
-    const whitepaperDate = new Date('2008-10-31');
-    const today = new Date();
-    const yearsSince = today.getFullYear() - whitepaperDate.getFullYear();
-    const yearsElement = document.getElementById('years-since');
-    if (yearsElement) {
-        yearsElement.textContent = yearsSince;
-    }
+// Keep the "years since" counter accurate even when the page was built earlier.
+const yearsElement = document.getElementById('years-since');
+if (yearsElement) {
+    yearsElement.textContent = new Date().getFullYear() - 2008;
 }
 
-// Update on page load
-updateYearsSince();
+// Remember the language the visitor picked; send first-time visitors
+// whose browser prefers French or Portuguese to their page.
+const STORAGE_KEY = 'btcpaper-lang';
+const pageLang = document.documentElement.lang;
 
-// Smooth scroll for navigation links
+document.querySelectorAll('.lang-btn').forEach(link => {
+    link.addEventListener('click', () => {
+        try { localStorage.setItem(STORAGE_KEY, link.dataset.lang); } catch (e) { /* storage unavailable */ }
+    });
+});
+
+(function redirectToPreferredLanguage() {
+    if (pageLang !== 'en' || location.pathname !== '/') return;
+    let stored = null;
+    try { stored = localStorage.getItem(STORAGE_KEY); } catch (e) { return; }
+    if (stored) return;
+    const browserLang = (navigator.language || '').toLowerCase().slice(0, 2);
+    if (browserLang === 'fr' || browserLang === 'pt') {
+        try { localStorage.setItem(STORAGE_KEY, browserLang); } catch (e) { /* storage unavailable */ }
+        location.replace('/' + browserLang + '/' + location.hash);
+    }
+})();
+
+// Smooth scroll for in-page navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
-        e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
     });
 });
 
 // Navbar shadow on scroll
 const navbar = document.querySelector('.navbar');
-let lastScroll = 0;
-
 window.addEventListener('scroll', () => {
-    const currentScroll = window.pageYOffset;
+    navbar.style.boxShadow = window.scrollY > 50 ? '0 2px 8px rgba(0, 0, 0, 0.1)' : 'none';
+}, { passive: true });
 
-    if (currentScroll > 50) {
-        navbar.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
-    } else {
-        navbar.style.boxShadow = 'none';
-    }
-
-    lastScroll = currentScroll;
-});
-
-// Animate elements on scroll
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
-
+// Animate cards on scroll
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.style.opacity = '1';
             entry.target.style.transform = 'translateY(0)';
+            observer.unobserve(entry.target);
         }
     });
-}, observerOptions);
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-// Observe concept cards
-document.querySelectorAll('.concept-card').forEach(card => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(30px)';
-    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(card);
-});
-
-// Observe stat cards
-document.querySelectorAll('.stat-card').forEach(card => {
+document.querySelectorAll('.concept-card, .stat-card').forEach(card => {
     card.style.opacity = '0';
     card.style.transform = 'translateY(30px)';
     card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';

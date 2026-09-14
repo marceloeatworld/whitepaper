@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>{{metaTitle}}</title>
+    <meta name="description" content="{{metaDescription|attr}}">
+    <meta name="author" content="Satoshi Nakamoto">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{canonical}}">
+
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="en" href="https://btcpaper.org/">
+    <link rel="alternate" hreflang="fr" href="https://btcpaper.org/fr/">
+    <link rel="alternate" hreflang="pt" href="https://btcpaper.org/pt/">
+    <link rel="alternate" hreflang="x-default" href="https://btcpaper.org/">
+    <link rel="alternate" type="application/pdf" href="https://btcpaper.org/bitcoin.pdf" title="Bitcoin: A Peer-to-Peer Electronic Cash System (PDF)">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="{{canonical}}">
+    <meta property="og:title" content="{{ogTitle|attr}}">
+    <meta property="og:description" content="{{ogDescription|attr}}">
+    <meta property="og:image" content="https://btcpaper.org/bitcoin-og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ogImageAlt|attr}}">
+    <meta property="og:locale" content="{{ogLocale}}">
+{{ogLocaleAlternates}}
+    <meta property="og:site_name" content="BTC Paper">
+    <meta property="article:author" content="Satoshi Nakamoto">
+    <meta property="article:published_time" content="2008-10-31">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ogTitle|attr}}">
+    <meta name="twitter:description" content="{{ogDescription|attr}}">
+    <meta name="twitter:image" content="https://btcpaper.org/bitcoin-og-image.png">
+    <meta name="twitter:image:alt" content="{{ogImageAlt|attr}}">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#f7931a">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Structured Data - JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://btcpaper.org/#website",
+          "url": "https://btcpaper.org/",
+          "name": "BTC Paper",
+          "inLanguage": ["en", "fr", "pt"],
+          "publisher": { "@id": "https://btcpaper.org/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://btcpaper.org/#organization",
+          "name": "BTC Paper",
+          "url": "https://btcpaper.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://btcpaper.org/android-chrome-512x512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "{{canonical}}",
+          "url": "{{canonical}}",
+          "name": {{metaTitle|json}},
+          "description": {{metaDescription|json}},
+          "inLanguage": "{{lang}}",
+          "isPartOf": { "@id": "https://btcpaper.org/#website" },
+          "about": { "@id": "https://btcpaper.org/#whitepaper" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://btcpaper.org/bitcoin-og-image.png",
+            "width": 1200,
+            "height": 630
+          },
+          "breadcrumb": { "@id": "{{canonical}}#breadcrumb" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "{{canonical}}#breadcrumb",
+          "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Bitcoin Whitepaper",
+            "item": "{{canonical}}"
+          }]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://btcpaper.org/#whitepaper",
+          "headline": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "name": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "author": {
+            "@type": "Person",
+            "name": "Satoshi Nakamoto"
+          },
+          "datePublished": "2008-10-31",
+          "inLanguage": "en",
+          "abstract": {{abstractEn|json}},
+          "description": "A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution.",
+          "url": "https://btcpaper.org/bitcoin.pdf",
+          "sameAs": "https://bitcoin.org/bitcoin.pdf",
+          "encoding": {
+            "@type": "MediaObject",
+            "contentUrl": "https://btcpaper.org/bitcoin.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": "184 KB"
+          },
+          "numberOfPages": 9,
+          "pageStart": 1,
+          "pageEnd": 9,
+          "about": [
+            { "@type": "Thing", "name": "Bitcoin" },
+            { "@type": "Thing", "name": "Cryptocurrency" },
+            { "@type": "Thing", "name": "Blockchain" },
+            { "@type": "Thing", "name": "Proof of work" },
+            { "@type": "Thing", "name": "Peer-to-peer network" }
+          ],
+          "keywords": "bitcoin, whitepaper, satoshi nakamoto, peer-to-peer, electronic cash, proof-of-work, double-spending, blockchain",
+          "publisher": { "@id": "https://btcpaper.org/#organization" },
+          "mainEntityOfPage": { "@id": "https://btcpaper.org/" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "{{canonical}}#faq",
+          "inLanguage": "{{lang}}",
+          "mainEntity": [
+            { "@type": "Question", "name": {{faq1Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq1A|json}} } },
+            { "@type": "Question", "name": {{faq2Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq2A|json}} } },
+            { "@type": "Question", "name": {{faq3Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq3A|json}} } },
+            { "@type": "Question", "name": {{faq4Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq4A|json}} } },
+            { "@type": "Question", "name": {{faq5Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq5A|json}} } },
+            { "@type": "Question", "name": {{faq6Q|json}}, "acceptedAnswer": { "@type": "Answer", "text": {{faq6A|json}} } }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="background-pattern"></div>
+
+    <nav class="navbar" aria-label="Main">
+        <div class="container nav-container">
+            <a href="{{home}}" class="logo" aria-label="Bitcoin Whitepaper home">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="16" cy="16" r="16" fill="#F7931A"/>
+                    <path d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.113-.92-.22-1.385-.326l.695-2.783L15.596 6l-.708 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.533 2.147-4.148.986-5.32.695l.95-3.805c1.172.293 4.929.872 4.37 3.11zm.535-5.569c-.487 1.953-3.495.96-4.47.717l.86-3.45c.975.243 4.118.696 3.61 2.733z" fill="white"/>
+                </svg>
+                <span>{{footerTitle}}</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">{{navAbout}}</a>
+                <a href="#read" class="nav-link">{{navRead}}</a>
+                <a href="#concepts" class="nav-link">{{navConcepts}}</a>
+                <a href="#faq" class="nav-link">{{navFaq}}</a>
+                <div class="lang-toggle" role="navigation" aria-label="Language">
+                    <a class="lang-btn{{activeEn}}" href="/" hreflang="en" lang="en" data-lang="en"{{ariaEn}}>EN</a>
+                    <a class="lang-btn{{activeFr}}" href="/fr/" hreflang="fr" lang="fr" data-lang="fr"{{ariaFr}}>FR</a>
+                    <a class="lang-btn{{activePt}}" href="/pt/" hreflang="pt" lang="pt" data-lang="pt"{{ariaPt}}>PT</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">{{heroBadge}}</div>
+                <h1 class="hero-title">{{heroTitle}}</h1>
+                <p class="hero-author">{{heroAuthor}} <span class="highlight">Satoshi Nakamoto</span></p>
+                <p class="hero-date"><time datetime="2008-10-31">{{heroDate}}</time></p>
+                <div class="hero-actions">
+                    <a href="#read" class="btn btn-primary">{{heroReadBtn}}</a>
+                    <a href="/bitcoin.pdf" download class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        {{heroDownloadBtn}}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="intro-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{aboutLabel}}</span>
+                    <h2>{{aboutTitle}}</h2>
+                </div>
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <p class="lead">{{aboutLead}}</p>
+                        <p>{{aboutText}}</p>
+                    </div>
+                    <div class="intro-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">{{statPages}}</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="years-since">{{yearsSince}}</div>
+                            <div class="stat-label">{{statYears}}</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">&infin;</div>
+                            <div class="stat-label">{{statImpact}}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="abstract" class="abstract-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{abstractLabel}}</span>
+                    <h2>{{abstractTitle}}</h2>
+                </div>
+                <blockquote class="abstract-quote">
+                    <p>{{abstractText}}</p>
+                    <cite>{{abstractCite}}</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <section id="contents" class="contents-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{contentsLabel}}</span>
+                    <h2>{{contentsTitle}}</h2>
+                    <p class="section-intro">{{contentsIntro}}</p>
+                </div>
+                <ol class="contents-list">
+                    <li><h3>{{toc1Title}}</h3><p>{{toc1Text}}</p></li>
+                    <li><h3>{{toc2Title}}</h3><p>{{toc2Text}}</p></li>
+                    <li><h3>{{toc3Title}}</h3><p>{{toc3Text}}</p></li>
+                    <li><h3>{{toc4Title}}</h3><p>{{toc4Text}}</p></li>
+                    <li><h3>{{toc5Title}}</h3><p>{{toc5Text}}</p></li>
+                    <li><h3>{{toc6Title}}</h3><p>{{toc6Text}}</p></li>
+                    <li><h3>{{toc7Title}}</h3><p>{{toc7Text}}</p></li>
+                    <li><h3>{{toc8Title}}</h3><p>{{toc8Text}}</p></li>
+                    <li><h3>{{toc9Title}}</h3><p>{{toc9Text}}</p></li>
+                    <li><h3>{{toc10Title}}</h3><p>{{toc10Text}}</p></li>
+                    <li><h3>{{toc11Title}}</h3><p>{{toc11Text}}</p></li>
+                    <li><h3>{{toc12Title}}</h3><p>{{toc12Text}}</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="read" class="pdf-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{pdfLabel}}</span>
+                    <h2>{{pdfTitle}}</h2>
+                </div>
+                <div class="pdf-wrapper">
+                    <div class="pdf-toolbar">
+                        <div class="pdf-info">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            <span class="pdf-filename">bitcoin.pdf</span>
+                            <span class="pdf-size">184 KB</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <a href="/bitcoin.pdf" download class="tool-btn" title="{{pdfDownloadTitle|attr}}" aria-label="{{pdfDownloadTitle|attr}}">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="/bitcoin.pdf" target="_blank" rel="noopener" class="tool-btn" title="{{pdfOpenTitle|attr}}" aria-label="{{pdfOpenTitle|attr}}">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="pdf-viewer-container">
+                        <iframe
+                            src="/bitcoin.pdf"
+                            width="100%"
+                            height="900"
+                            loading="lazy"
+                            title="Bitcoin Whitepaper"
+                            class="pdf-iframe">
+                        </iframe>
+                        <div class="pdf-fallback">
+                            <p>{{pdfFallback}} <a href="/bitcoin.pdf" target="_blank" rel="noopener">{{pdfFallbackLink}}</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="concepts" class="concepts-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{conceptsLabel}}</span>
+                    <h2>{{conceptsTitle}}</h2>
+                </div>
+                <div class="concepts-grid">
+                    <div class="concept-card">
+                        <div class="concept-number">01</div>
+                        <h3>{{concept1Title}}</h3>
+                        <p>{{concept1Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept1Tag}}</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">02</div>
+                        <h3>{{concept2Title}}</h3>
+                        <p>{{concept2Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept2Tag}}</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">03</div>
+                        <h3>{{concept3Title}}</h3>
+                        <p>{{concept3Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept3Tag}}</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">04</div>
+                        <h3>{{concept4Title}}</h3>
+                        <p>{{concept4Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept4Tag}}</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">05</div>
+                        <h3>{{concept5Title}}</h3>
+                        <p>{{concept5Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept5Tag}}</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">06</div>
+                        <h3>{{concept6Title}}</h3>
+                        <p>{{concept6Text}}</p>
+                        <div class="concept-footer"><span class="concept-tag">{{concept6Tag}}</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="history" class="history-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{historyLabel}}</span>
+                    <h2>{{historyTitle}}</h2>
+                </div>
+                <div class="history-content">
+                    <div class="history-text">
+                        <h3>{{historySubtitle}}</h3>
+                        <p class="history-lead">{{historyLead}}</p>
+                        <p>{{historyP1}}</p>
+                        <blockquote class="ford-quote">
+                            <p>{{fordQuote}}</p>
+                            <cite>{{fordQuoteCite}}</cite>
+                        </blockquote>
+                        <p>{{historyP2}}</p>
+                        <div class="history-connection">
+                            <h4>{{historyConnectionTitle}}</h4>
+                            <p>{{historyConnectionText}}</p>
+                        </div>
+                    </div>
+                    <div class="history-image">
+                        <figure class="image-wrapper">
+                            <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&amp;r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">
+                                <img src="/ford_energy.webp" width="512" height="713" alt="{{imageAlt|attr}}" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption class="image-caption">
+                                <p><strong>{{imageCaption1}}</strong></p>
+                                <p>{{imageCaption2}}</p>
+                                <p class="source-link">
+                                    <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&amp;r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">{{imageSource}} &rarr;</a>
+                                </p>
+                            </figcaption>
+                        </figure>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">1921</div>
+                                <div class="timeline-desc">{{timeline1}}</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2008</div>
+                                <div class="timeline-desc">{{timeline2}}</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2009</div>
+                                <div class="timeline-desc">{{timeline3}}</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">{{faqLabel}}</span>
+                    <h2>{{faqTitle}}</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary><h3>{{faq1Q}}</h3></summary>
+                        <p>{{faq1A}}</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>{{faq2Q}}</h3></summary>
+                        <p>{{faq2A}}</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>{{faq3Q}}</h3></summary>
+                        <p>{{faq3A}}</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>{{faq4Q}}</h3></summary>
+                        <p>{{faq4A}}</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>{{faq5Q}}</h3></summary>
+                        <p>{{faq5A}}</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>{{faq6Q}}</h3></summary>
+                        <p>{{faq6A}}</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <blockquote class="bitcoin-quote">
+                    <p>{{satoshiQuote}}</p>
+                    <cite>{{satoshiQuoteCite}}</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>{{footerTitle}}</h3>
+                    <p>{{footerText}}</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">Bitcoin.org</a>
+                    <a href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener">GitHub</a>
+                    <a href="/bitcoin.pdf" download>{{heroDownloadBtn}}</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>{{footerCopyright}}</p>
+                <p class="footer-langs"><a href="/" hreflang="en">English</a> &middot; <a href="/fr/" hreflang="fr">Français</a> &middot; <a href="/pt/" hreflang="pt">Português</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+</body>
+</html>

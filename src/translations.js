@@ -1,0 +1,440 @@
+// Translations for btcpaper.org. Consumed by build.js at build time.
+export const translations = {
+    en: {
+        // SEO Meta
+        metaTitle: "Bitcoin Whitepaper PDF: A Peer-to-Peer Electronic Cash System",
+        metaDescription: "Read and download the original Bitcoin whitepaper (PDF, 9 pages) by Satoshi Nakamoto, published October 31, 2008. Abstract, table of contents, key concepts and FAQ.",
+        ogTitle: "Bitcoin Whitepaper - A Peer-to-Peer Electronic Cash System",
+        ogDescription: "Read and download the original Bitcoin whitepaper by Satoshi Nakamoto. The 9-page document that introduced decentralized digital cash to the world.",
+        ogImageAlt: "Bitcoin: A Peer-to-Peer Electronic Cash System, whitepaper by Satoshi Nakamoto",
+
+        // Navigation
+        navAbout: "About",
+        navRead: "Read",
+        navConcepts: "Key Concepts",
+        navFaq: "FAQ",
+
+        // Hero
+        heroBadge: "Original Document, 2008",
+        heroTitle: "Bitcoin: A Peer-to-Peer Electronic Cash System",
+        heroAuthor: "By",
+        heroDate: "October 31, 2008",
+        heroReadBtn: "Read Now",
+        heroDownloadBtn: "Download PDF",
+
+        // About section
+        aboutLabel: "Introduction",
+        aboutTitle: "About the Whitepaper",
+        aboutLead: "The Bitcoin whitepaper, published in 2008 by the pseudonymous Satoshi Nakamoto, is the foundational document that introduced the world's first decentralized cryptocurrency.",
+        aboutText: "This revolutionary paper presents an electronic payment system based on cryptographic proof rather than trust in third parties, enabling any two willing parties to transact directly without the need for a trusted intermediary.",
+        statPages: "Pages",
+        statYears: "Years",
+        statImpact: "Impact",
+
+        // Abstract section
+        abstractLabel: "Abstract",
+        abstractTitle: "The Original Abstract",
+        abstractText: "A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the main benefits are lost if a trusted third party is still required to prevent double-spending. We propose a solution to the double-spending problem using a peer-to-peer network. The network timestamps transactions by hashing them into an ongoing chain of hash-based proof-of-work, forming a record that cannot be changed without redoing the proof-of-work. The longest chain not only serves as proof of the sequence of events witnessed, but proof that it came from the largest pool of CPU power. As long as a majority of CPU power is controlled by nodes that are not cooperating to attack the network, they'll generate the longest chain and outpace attackers. The network itself requires minimal structure. Messages are broadcast on a best effort basis, and nodes can leave and rejoin the network at will, accepting the longest proof-of-work chain as proof of what happened while they were gone.",
+        abstractCite: "Satoshi Nakamoto, abstract of the Bitcoin whitepaper",
+
+        // Contents section
+        contentsLabel: "Table of Contents",
+        contentsTitle: "What the Whitepaper Covers",
+        contentsIntro: "The paper is nine pages long and organized into twelve short sections. Here is what each one explains.",
+        toc1Title: "Introduction",
+        toc1Text: "Why commerce on the internet still depends on trusted financial institutions, and the cost of that trust.",
+        toc2Title: "Transactions",
+        toc2Text: "A coin is defined as a chain of digital signatures. The double-spending problem is stated.",
+        toc3Title: "Timestamp Server",
+        toc3Text: "Hashing a block of items and publishing the hash proves the data existed at that time.",
+        toc4Title: "Proof-of-Work",
+        toc4Text: "A Hashcash-style proof-of-work makes blocks costly to produce and lets the majority of CPU power decide.",
+        toc5Title: "Network",
+        toc5Text: "The steps every node follows to broadcast, validate and chain transactions into blocks.",
+        toc6Title: "Incentive",
+        toc6Text: "New coins and transaction fees reward the node that creates a block, encouraging honest behavior.",
+        toc7Title: "Reclaiming Disk Space",
+        toc7Text: "Spent transactions can be pruned with a Merkle tree, keeping old blocks small.",
+        toc8Title: "Simplified Payment Verification",
+        toc8Text: "Lightweight clients can verify payments by keeping only block headers.",
+        toc9Title: "Combining and Splitting Value",
+        toc9Text: "Transactions have multiple inputs and outputs so value can be split and merged.",
+        toc10Title: "Privacy",
+        toc10Text: "Public keys stay anonymous while transactions are public, unlike the traditional banking model.",
+        toc11Title: "Calculations",
+        toc11Text: "The probability that an attacker catches up with the honest chain, shown to drop exponentially.",
+        toc12Title: "Conclusion",
+        toc12Text: "A system for electronic transactions without relying on trust, using a proof-of-work chain.",
+
+        // History section
+        historyLabel: "Historical Context",
+        historyTitle: "A Vision Over a Century in the Making",
+        historySubtitle: "Henry Ford's Prophetic Vision",
+        historyLead: "Over 100 years ago, Henry Ford predicted that an \"energy currency\" would replace gold and stop wars. This vision has now materialized as Bitcoin.",
+        historyP1: "In a 1921 article in the New York Tribune, Ford proposed a revolutionary idea: a currency backed by energy rather than gold. He envisioned a monetary system where the unit of exchange would be based on the universal constant of energy, making it impossible for any single nation to control or manipulate.",
+        fordQuote: "\"Under the energy currency system the standard would be a certain amount of energy exerted for one hour that would be equal to one dollar. It's simply a case of thinking and calculating in terms different from those laid down to us by the international banking group.\"",
+        fordQuoteCite: "Henry Ford, 1921",
+        historyP2: "Ford believed this system would eliminate the power of bankers to control the world's money supply and prevent wars fought over gold reserves. His vision was remarkably prescient of Bitcoin's proof-of-work mechanism, where computational energy secures the network and creates new currency.",
+        historyConnectionTitle: "The Bitcoin Connection",
+        historyConnectionText: "Bitcoin realizes Ford's vision through its proof-of-work mining process, where electrical energy is literally converted into digital currency. Miners expend real-world energy (electricity) to solve cryptographic puzzles, securing the network and minting new bitcoins. This creates a direct, measurable link between energy expenditure and monetary value, exactly as Ford envisioned a century ago.",
+        imageAlt: "Front page of the New York Tribune, December 4, 1921: Ford Would Replace Gold With Currency Based on Energy",
+        imageCaption1: "New York Tribune, December 4, 1921",
+        imageCaption2: "\"Ford Would Replace Gold With Currency Based on Energy\"",
+        imageSource: "View original at Library of Congress",
+        timeline1: "Ford proposes energy currency",
+        timeline2: "Bitcoin whitepaper published",
+        timeline3: "Bitcoin network launched",
+
+        // PDF section
+        pdfLabel: "Document",
+        pdfTitle: "Read the Original Paper",
+        pdfDownloadTitle: "Download the PDF",
+        pdfOpenTitle: "Open the PDF in a new tab",
+        pdfFallback: "Unable to display PDF?",
+        pdfFallbackLink: "Open it directly",
+
+        // Concepts section
+        conceptsLabel: "Core Ideas",
+        conceptsTitle: "Key Concepts",
+        concept1Title: "Decentralization",
+        concept1Text: "A distributed network with no central authority, maintained by peers worldwide through consensus.",
+        concept1Tag: "Network",
+        concept2Title: "Blockchain",
+        concept2Text: "An immutable chain of transaction blocks, secured through cryptographic proof-of-work.",
+        concept2Tag: "Data Structure",
+        concept3Title: "P2P Transactions",
+        concept3Text: "Direct value transfers between users without intermediaries or trusted third parties.",
+        concept3Tag: "Payment System",
+        concept4Title: "Proof of Work",
+        concept4Text: "Energy-intensive consensus mechanism where miners compete using computational power to secure the network and create new coins.",
+        concept4Tag: "Security",
+        concept5Title: "Cryptographic Security",
+        concept5Text: "Mathematical algorithms ensuring transaction authenticity and preventing double-spending.",
+        concept5Tag: "Cryptography",
+        concept6Title: "Controlled Supply",
+        concept6Text: "New coins are issued to block creators as an incentive, like gold miners adding gold to circulation. The 21 million cap was set in the software released in 2009.",
+        concept6Tag: "Economics",
+
+        // FAQ section
+        faqLabel: "FAQ",
+        faqTitle: "Frequently Asked Questions",
+        faq1Q: "Who wrote the Bitcoin whitepaper?",
+        faq1A: "The whitepaper is signed by Satoshi Nakamoto, a pseudonym. Satoshi announced the paper on the Cryptography Mailing List on October 31, 2008, released the first Bitcoin software in January 2009, and stopped communicating publicly in 2011. The real identity behind the name has never been confirmed.",
+        faq2Q: "How long is the Bitcoin whitepaper?",
+        faq2A: "The whitepaper is nine pages long, about 3,200 words, and is organized into twelve sections plus an abstract and eight references. It can be read in under thirty minutes.",
+        faq3Q: "What problem does the whitepaper solve?",
+        faq3A: "It solves the double-spending problem for digital cash without a trusted third party. Transactions are timestamped into a chain of hash-based proof-of-work, so the longest chain becomes the accepted history as long as honest nodes control the majority of CPU power.",
+        faq4Q: "Does the whitepaper mention the 21 million bitcoin supply limit?",
+        faq4A: "No. The paper explains that new coins are issued to the creator of each block as an incentive, but it never states a fixed maximum supply. The 21 million cap and the halving schedule were implemented in the Bitcoin software released in January 2009.",
+        faq5Q: "Where can I download the original Bitcoin whitepaper PDF?",
+        faq5A: "You can download the original English PDF (184 KB) directly from this page. The same file is hosted at bitcoin.org/bitcoin.pdf, where Satoshi first published it.",
+        faq6Q: "Is the Bitcoin whitepaper available in French or Portuguese?",
+        faq6A: "The PDF on this page is the original English version. This website offers a French and a Portuguese summary of the paper, including the abstract, the table of contents, and the key concepts.",
+
+        // Quote section
+        satoshiQuote: "\"What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party.\"",
+        satoshiQuoteCite: "Satoshi Nakamoto, Bitcoin Whitepaper",
+
+        // Footer
+        footerTitle: "Bitcoin Whitepaper",
+        footerText: "Original document published by Satoshi Nakamoto on October 31, 2008",
+        footerCopyright: "The Bitcoin whitepaper is freely available and redistributable.",
+
+        // 404 page
+        notFoundTitle: "Page not found",
+        notFoundText: "The page you are looking for does not exist.",
+        notFoundLink: "Back to the Bitcoin whitepaper"
+    },
+
+    fr: {
+        // SEO Meta
+        metaTitle: "Livre blanc Bitcoin (whitepaper PDF) de Satoshi Nakamoto",
+        metaDescription: "Lisez et téléchargez le whitepaper Bitcoin original (PDF, 9 pages) de Satoshi Nakamoto, publié le 31 octobre 2008. Résumé, table des matières, concepts clés et FAQ en français.",
+        ogTitle: "Livre blanc Bitcoin - Un système de monnaie électronique pair-à-pair",
+        ogDescription: "Lisez et téléchargez le whitepaper Bitcoin original de Satoshi Nakamoto. Le document de 9 pages qui a introduit la monnaie numérique décentralisée.",
+        ogImageAlt: "Bitcoin : un système de monnaie électronique pair-à-pair, whitepaper de Satoshi Nakamoto",
+
+        // Navigation
+        navAbout: "À propos",
+        navRead: "Lire",
+        navConcepts: "Concepts clés",
+        navFaq: "FAQ",
+
+        // Hero
+        heroBadge: "Document original, 2008",
+        heroTitle: "Bitcoin : un système de monnaie électronique pair-à-pair",
+        heroAuthor: "Par",
+        heroDate: "31 octobre 2008",
+        heroReadBtn: "Lire maintenant",
+        heroDownloadBtn: "Télécharger le PDF",
+
+        // About section
+        aboutLabel: "Introduction",
+        aboutTitle: "À propos du whitepaper",
+        aboutLead: "Le whitepaper Bitcoin, publié en 2008 par le pseudonyme Satoshi Nakamoto, est le document fondateur qui a introduit la première cryptomonnaie décentralisée au monde.",
+        aboutText: "Ce document révolutionnaire présente un système de paiement électronique basé sur des preuves cryptographiques plutôt que sur la confiance en des tiers, permettant à deux parties consentantes de réaliser des transactions directement sans intermédiaire de confiance.",
+        statPages: "Pages",
+        statYears: "Ans",
+        statImpact: "Impact",
+
+        // Abstract section
+        abstractLabel: "Résumé",
+        abstractTitle: "Le résumé original",
+        abstractText: "Une version purement pair-à-pair de monnaie électronique permettrait d'envoyer des paiements en ligne directement d'une partie à une autre sans passer par une institution financière. Les signatures numériques apportent une partie de la solution, mais les principaux avantages sont perdus si un tiers de confiance reste nécessaire pour empêcher la double dépense. Nous proposons une solution au problème de la double dépense à l'aide d'un réseau pair-à-pair. Le réseau horodate les transactions en les hachant dans une chaîne continue de preuves de travail basées sur le hachage, formant un enregistrement qui ne peut être modifié sans refaire la preuve de travail. La chaîne la plus longue sert non seulement de preuve de la séquence des événements observés, mais aussi de preuve qu'elle provient du plus grand ensemble de puissance de calcul. Tant que la majorité de la puissance de calcul est contrôlée par des nœuds qui ne coopèrent pas pour attaquer le réseau, ils généreront la chaîne la plus longue et devanceront les attaquants. Le réseau lui-même nécessite une structure minimale. Les messages sont diffusés au mieux, et les nœuds peuvent quitter et rejoindre le réseau à volonté, en acceptant la plus longue chaîne de preuves de travail comme preuve de ce qui s'est passé pendant leur absence.",
+        abstractCite: "Satoshi Nakamoto, résumé du whitepaper Bitcoin (traduction)",
+
+        // Contents section
+        contentsLabel: "Table des matières",
+        contentsTitle: "Ce que contient le whitepaper",
+        contentsIntro: "Le document fait neuf pages et se compose de douze courtes sections. Voici ce que chacune explique.",
+        toc1Title: "Introduction",
+        toc1Text: "Pourquoi le commerce sur Internet dépend encore d'institutions financières de confiance, et ce que cette confiance coûte.",
+        toc2Title: "Transactions",
+        toc2Text: "Une pièce est définie comme une chaîne de signatures numériques. Le problème de la double dépense est posé.",
+        toc3Title: "Serveur d'horodatage",
+        toc3Text: "Hacher un bloc d'éléments et publier le hachage prouve que les données existaient à ce moment-là.",
+        toc4Title: "Preuve de travail",
+        toc4Text: "Une preuve de travail de type Hashcash rend les blocs coûteux à produire et laisse la majorité de la puissance de calcul décider.",
+        toc5Title: "Réseau",
+        toc5Text: "Les étapes que chaque nœud suit pour diffuser, valider et enchaîner les transactions en blocs.",
+        toc6Title: "Incitation",
+        toc6Text: "Les nouvelles pièces et les frais de transaction récompensent le nœud qui crée un bloc, encourageant l'honnêteté.",
+        toc7Title: "Récupération d'espace disque",
+        toc7Text: "Les transactions dépensées peuvent être élaguées grâce à un arbre de Merkle, gardant les anciens blocs légers.",
+        toc8Title: "Vérification simplifiée des paiements",
+        toc8Text: "Des clients légers peuvent vérifier les paiements en ne conservant que les en-têtes de blocs.",
+        toc9Title: "Combiner et diviser la valeur",
+        toc9Text: "Les transactions ont plusieurs entrées et sorties afin de pouvoir diviser et fusionner la valeur.",
+        toc10Title: "Confidentialité",
+        toc10Text: "Les clés publiques restent anonymes alors que les transactions sont publiques, à l'inverse du modèle bancaire traditionnel.",
+        toc11Title: "Calculs",
+        toc11Text: "La probabilité qu'un attaquant rattrape la chaîne honnête, dont on montre qu'elle décroît exponentiellement.",
+        toc12Title: "Conclusion",
+        toc12Text: "Un système de transactions électroniques sans recours à la confiance, fondé sur une chaîne de preuves de travail.",
+
+        // History section
+        historyLabel: "Contexte historique",
+        historyTitle: "Une vision vieille d'un siècle",
+        historySubtitle: "La vision prophétique d'Henry Ford",
+        historyLead: "Il y a plus de 100 ans, Henry Ford prédisait qu'une \"monnaie énergétique\" remplacerait l'or et stopperait les guerres. Cette vision s'est maintenant matérialisée sous la forme du Bitcoin.",
+        historyP1: "Dans un article de 1921 du New York Tribune, Ford proposait une idée révolutionnaire : une monnaie adossée à l'énergie plutôt qu'à l'or. Il envisageait un système monétaire où l'unité d'échange serait basée sur la constante universelle de l'énergie, rendant impossible pour une seule nation de la contrôler ou de la manipuler.",
+        fordQuote: "\"Sous le système de monnaie énergétique, l'étalon serait une certaine quantité d'énergie dépensée pendant une heure qui équivaudrait à un dollar. C'est simplement une question de penser et de calculer en termes différents de ceux imposés par le groupe bancaire international.\"",
+        fordQuoteCite: "Henry Ford, 1921",
+        historyP2: "Ford croyait que ce système éliminerait le pouvoir des banquiers de contrôler la masse monétaire mondiale et préviendrait les guerres menées pour les réserves d'or. Sa vision était remarquablement prémonitoire du mécanisme de preuve de travail de Bitcoin, où l'énergie computationnelle sécurise le réseau et crée de la nouvelle monnaie.",
+        historyConnectionTitle: "La connexion Bitcoin",
+        historyConnectionText: "Bitcoin réalise la vision de Ford grâce à son processus de minage par preuve de travail, où l'énergie électrique est littéralement convertie en monnaie numérique. Les mineurs dépensent de l'énergie réelle (électricité) pour résoudre des énigmes cryptographiques, sécurisant le réseau et créant de nouveaux bitcoins. Cela établit un lien direct et mesurable entre la dépense énergétique et la valeur monétaire, exactement comme Ford l'avait envisagé il y a un siècle.",
+        imageAlt: "Une du New York Tribune du 4 décembre 1921 : Ford remplacerait l'or par une monnaie basée sur l'énergie",
+        imageCaption1: "New York Tribune, 4 décembre 1921",
+        imageCaption2: "\"Ford remplacerait l'or par une monnaie basée sur l'énergie\"",
+        imageSource: "Voir l'original à la Bibliothèque du Congrès",
+        timeline1: "Ford propose la monnaie énergétique",
+        timeline2: "Publication du whitepaper Bitcoin",
+        timeline3: "Lancement du réseau Bitcoin",
+
+        // PDF section
+        pdfLabel: "Document",
+        pdfTitle: "Lire le document original",
+        pdfDownloadTitle: "Télécharger le PDF",
+        pdfOpenTitle: "Ouvrir le PDF dans un nouvel onglet",
+        pdfFallback: "Impossible d'afficher le PDF ?",
+        pdfFallbackLink: "Ouvrez-le directement",
+
+        // Concepts section
+        conceptsLabel: "Idées fondamentales",
+        conceptsTitle: "Concepts clés",
+        concept1Title: "Décentralisation",
+        concept1Text: "Un réseau distribué sans autorité centrale, maintenu par des pairs à travers le monde par consensus.",
+        concept1Tag: "Réseau",
+        concept2Title: "Blockchain",
+        concept2Text: "Une chaîne immuable de blocs de transactions, sécurisée par preuve de travail cryptographique.",
+        concept2Tag: "Structure de données",
+        concept3Title: "Transactions P2P",
+        concept3Text: "Transferts de valeur directs entre utilisateurs sans intermédiaires ni tiers de confiance.",
+        concept3Tag: "Système de paiement",
+        concept4Title: "Preuve de travail",
+        concept4Text: "Mécanisme de consensus gourmand en énergie où les mineurs utilisent la puissance de calcul pour sécuriser le réseau et créer de nouvelles pièces.",
+        concept4Tag: "Sécurité",
+        concept5Title: "Sécurité cryptographique",
+        concept5Text: "Algorithmes mathématiques garantissant l'authenticité des transactions et prévenant la double dépense.",
+        concept5Tag: "Cryptographie",
+        concept6Title: "Émission contrôlée",
+        concept6Text: "De nouvelles pièces sont émises aux créateurs de blocs en guise d'incitation, comme les mineurs d'or ajoutent de l'or en circulation. Le plafond de 21 millions a été fixé dans le logiciel publié en 2009.",
+        concept6Tag: "Économie",
+
+        // FAQ section
+        faqLabel: "FAQ",
+        faqTitle: "Questions fréquentes",
+        faq1Q: "Qui a écrit le whitepaper Bitcoin ?",
+        faq1A: "Le whitepaper est signé Satoshi Nakamoto, un pseudonyme. Satoshi a annoncé le document sur la Cryptography Mailing List le 31 octobre 2008, a publié le premier logiciel Bitcoin en janvier 2009, puis a cessé de communiquer publiquement en 2011. L'identité réelle derrière ce nom n'a jamais été confirmée.",
+        faq2Q: "Quelle est la longueur du whitepaper Bitcoin ?",
+        faq2A: "Le whitepaper fait neuf pages, environ 3 200 mots, et se compose de douze sections, d'un résumé et de huit références. Il se lit en moins de trente minutes.",
+        faq3Q: "Quel problème le whitepaper résout-il ?",
+        faq3A: "Il résout le problème de la double dépense pour la monnaie numérique sans tiers de confiance. Les transactions sont horodatées dans une chaîne de preuves de travail, de sorte que la chaîne la plus longue devient l'historique accepté tant que les nœuds honnêtes contrôlent la majorité de la puissance de calcul.",
+        faq4Q: "Le whitepaper mentionne-t-il la limite de 21 millions de bitcoins ?",
+        faq4A: "Non. Le document explique que de nouvelles pièces sont attribuées au créateur de chaque bloc en guise d'incitation, mais il n'indique jamais d'offre maximale fixe. Le plafond de 21 millions et le calendrier de halving ont été implémentés dans le logiciel Bitcoin publié en janvier 2009.",
+        faq5Q: "Où télécharger le PDF original du whitepaper Bitcoin ?",
+        faq5A: "Vous pouvez télécharger le PDF original en anglais (184 Ko) directement depuis cette page. Le même fichier est hébergé sur bitcoin.org/bitcoin.pdf, où Satoshi l'a publié pour la première fois.",
+        faq6Q: "Le whitepaper Bitcoin existe-t-il en français ?",
+        faq6A: "Le PDF de cette page est la version originale en anglais. Ce site propose en français le résumé, la table des matières et les concepts clés du document.",
+
+        // Quote section
+        satoshiQuote: "\"Ce qui est nécessaire est un système de paiement électronique basé sur une preuve cryptographique plutôt que sur la confiance, permettant à deux parties consentantes de réaliser des transactions directement sans avoir besoin d'un tiers de confiance.\"",
+        satoshiQuoteCite: "Satoshi Nakamoto, whitepaper Bitcoin",
+
+        // Footer
+        footerTitle: "Whitepaper Bitcoin",
+        footerText: "Document original publié par Satoshi Nakamoto le 31 octobre 2008",
+        footerCopyright: "Le whitepaper Bitcoin est librement accessible et redistribuable.",
+
+        // 404 page
+        notFoundTitle: "Page introuvable",
+        notFoundText: "La page que vous cherchez n'existe pas.",
+        notFoundLink: "Retour au whitepaper Bitcoin"
+    },
+
+    pt: {
+        // SEO Meta
+        metaTitle: "Whitepaper do Bitcoin em PDF - Satoshi Nakamoto",
+        metaDescription: "Leia e baixe o whitepaper original do Bitcoin (PDF, 9 páginas) de Satoshi Nakamoto, publicado em 31 de outubro de 2008. Resumo, índice, conceitos-chave e FAQ em português.",
+        ogTitle: "Whitepaper do Bitcoin - Um sistema de dinheiro eletrônico ponto a ponto",
+        ogDescription: "Leia e baixe o whitepaper original do Bitcoin de Satoshi Nakamoto. O documento de 9 páginas que apresentou o dinheiro digital descentralizado ao mundo.",
+        ogImageAlt: "Bitcoin: um sistema de dinheiro eletrônico ponto a ponto, whitepaper de Satoshi Nakamoto",
+
+        // Navigation
+        navAbout: "Sobre",
+        navRead: "Ler",
+        navConcepts: "Conceitos-chave",
+        navFaq: "FAQ",
+
+        // Hero
+        heroBadge: "Documento original, 2008",
+        heroTitle: "Bitcoin: um sistema de dinheiro eletrônico ponto a ponto",
+        heroAuthor: "Por",
+        heroDate: "31 de outubro de 2008",
+        heroReadBtn: "Ler agora",
+        heroDownloadBtn: "Baixar PDF",
+
+        // About section
+        aboutLabel: "Introdução",
+        aboutTitle: "Sobre o whitepaper",
+        aboutLead: "O whitepaper do Bitcoin, publicado em 2008 pelo pseudônimo Satoshi Nakamoto, é o documento fundamental que introduziu a primeira criptomoeda descentralizada do mundo.",
+        aboutText: "Este artigo revolucionário apresenta um sistema de pagamento eletrônico baseado em prova criptográfica em vez de confiança em terceiros, permitindo que duas partes interessadas realizem transações diretamente sem a necessidade de um intermediário confiável.",
+        statPages: "Páginas",
+        statYears: "Anos",
+        statImpact: "Impacto",
+
+        // Abstract section
+        abstractLabel: "Resumo",
+        abstractTitle: "O resumo original",
+        abstractText: "Uma versão puramente ponto a ponto de dinheiro eletrônico permitiria que pagamentos online fossem enviados diretamente de uma parte para outra sem passar por uma instituição financeira. As assinaturas digitais fornecem parte da solução, mas os principais benefícios se perdem se um terceiro confiável ainda for necessário para evitar o gasto duplo. Propomos uma solução para o problema do gasto duplo usando uma rede ponto a ponto. A rede registra a data e hora das transações inserindo seus hashes em uma cadeia contínua de prova de trabalho baseada em hash, formando um registro que não pode ser alterado sem refazer a prova de trabalho. A cadeia mais longa serve não apenas como prova da sequência de eventos testemunhados, mas como prova de que veio do maior conjunto de poder de CPU. Enquanto a maioria do poder de CPU for controlada por nós que não cooperam para atacar a rede, eles gerarão a cadeia mais longa e superarão os atacantes. A rede em si requer uma estrutura mínima. As mensagens são transmitidas com base no melhor esforço, e os nós podem sair e voltar à rede à vontade, aceitando a cadeia de prova de trabalho mais longa como prova do que aconteceu enquanto estavam ausentes.",
+        abstractCite: "Satoshi Nakamoto, resumo do whitepaper do Bitcoin (tradução)",
+
+        // Contents section
+        contentsLabel: "Índice",
+        contentsTitle: "O que o whitepaper aborda",
+        contentsIntro: "O documento tem nove páginas e está organizado em doze seções curtas. Veja o que cada uma explica.",
+        toc1Title: "Introdução",
+        toc1Text: "Por que o comércio na internet ainda depende de instituições financeiras confiáveis, e o custo dessa confiança.",
+        toc2Title: "Transações",
+        toc2Text: "Uma moeda é definida como uma cadeia de assinaturas digitais. O problema do gasto duplo é apresentado.",
+        toc3Title: "Servidor de carimbo de tempo",
+        toc3Text: "Calcular o hash de um bloco de itens e publicá-lo prova que os dados existiam naquele momento.",
+        toc4Title: "Prova de trabalho",
+        toc4Text: "Uma prova de trabalho no estilo Hashcash torna os blocos caros de produzir e deixa a maioria do poder de CPU decidir.",
+        toc5Title: "Rede",
+        toc5Text: "Os passos que cada nó segue para transmitir, validar e encadear transações em blocos.",
+        toc6Title: "Incentivo",
+        toc6Text: "Novas moedas e taxas de transação recompensam o nó que cria um bloco, incentivando o comportamento honesto.",
+        toc7Title: "Recuperação de espaço em disco",
+        toc7Text: "Transações gastas podem ser podadas com uma árvore de Merkle, mantendo os blocos antigos pequenos.",
+        toc8Title: "Verificação simplificada de pagamento",
+        toc8Text: "Clientes leves podem verificar pagamentos mantendo apenas os cabeçalhos dos blocos.",
+        toc9Title: "Combinando e dividindo valor",
+        toc9Text: "As transações têm várias entradas e saídas para que o valor possa ser dividido e combinado.",
+        toc10Title: "Privacidade",
+        toc10Text: "As chaves públicas permanecem anônimas enquanto as transações são públicas, ao contrário do modelo bancário tradicional.",
+        toc11Title: "Cálculos",
+        toc11Text: "A probabilidade de um atacante alcançar a cadeia honesta, que se mostra cair exponencialmente.",
+        toc12Title: "Conclusão",
+        toc12Text: "Um sistema de transações eletrônicas sem depender de confiança, usando uma cadeia de prova de trabalho.",
+
+        // History section
+        historyLabel: "Contexto histórico",
+        historyTitle: "Uma visão de mais de um século",
+        historySubtitle: "A visão profética de Henry Ford",
+        historyLead: "Há mais de 100 anos, Henry Ford previu que uma \"moeda energética\" substituiria o ouro e impediria guerras. Essa visão agora se materializou como Bitcoin.",
+        historyP1: "Em um artigo de 1921 no New York Tribune, Ford propôs uma ideia revolucionária: uma moeda lastreada em energia em vez de ouro. Ele imaginou um sistema monetário onde a unidade de troca seria baseada na constante universal de energia, tornando impossível para qualquer nação controlar ou manipular.",
+        fordQuote: "\"Sob o sistema de moeda energética, o padrão seria uma certa quantidade de energia despendida por uma hora que seria igual a um dólar. É simplesmente uma questão de pensar e calcular em termos diferentes daqueles estabelecidos para nós pelo grupo bancário internacional.\"",
+        fordQuoteCite: "Henry Ford, 1921",
+        historyP2: "Ford acreditava que este sistema eliminaria o poder dos banqueiros de controlar a oferta monetária mundial e preveniria guerras travadas por reservas de ouro. Sua visão foi notavelmente premonitória do mecanismo de prova de trabalho do Bitcoin, onde a energia computacional protege a rede e cria nova moeda.",
+        historyConnectionTitle: "A conexão Bitcoin",
+        historyConnectionText: "O Bitcoin realiza a visão de Ford através de seu processo de mineração por prova de trabalho, onde a energia elétrica é literalmente convertida em moeda digital. Os mineradores gastam energia real (eletricidade) para resolver quebra-cabeças criptográficos, protegendo a rede e criando novos bitcoins. Isso cria uma ligação direta e mensurável entre gasto de energia e valor monetário, exatamente como Ford imaginou há um século.",
+        imageAlt: "Primeira página do New York Tribune de 4 de dezembro de 1921: Ford substituiria o ouro por uma moeda baseada em energia",
+        imageCaption1: "New York Tribune, 4 de dezembro de 1921",
+        imageCaption2: "\"Ford substituiria o ouro por uma moeda baseada em energia\"",
+        imageSource: "Ver original na Biblioteca do Congresso",
+        timeline1: "Ford propõe moeda energética",
+        timeline2: "Whitepaper do Bitcoin publicado",
+        timeline3: "Rede Bitcoin lançada",
+
+        // PDF section
+        pdfLabel: "Documento",
+        pdfTitle: "Ler o documento original",
+        pdfDownloadTitle: "Baixar o PDF",
+        pdfOpenTitle: "Abrir o PDF em uma nova aba",
+        pdfFallback: "Não consegue visualizar o PDF?",
+        pdfFallbackLink: "Abra-o diretamente",
+
+        // Concepts section
+        conceptsLabel: "Ideias fundamentais",
+        conceptsTitle: "Conceitos-chave",
+        concept1Title: "Descentralização",
+        concept1Text: "Uma rede distribuída sem autoridade central, mantida por pares em todo o mundo através de consenso.",
+        concept1Tag: "Rede",
+        concept2Title: "Blockchain",
+        concept2Text: "Uma cadeia imutável de blocos de transações, protegida por prova de trabalho criptográfica.",
+        concept2Tag: "Estrutura de dados",
+        concept3Title: "Transações P2P",
+        concept3Text: "Transferências diretas de valor entre usuários sem intermediários ou terceiros confiáveis.",
+        concept3Tag: "Sistema de pagamento",
+        concept4Title: "Prova de trabalho",
+        concept4Text: "Mecanismo de consenso intensivo em energia onde mineradores competem usando poder computacional para proteger a rede e criar novas moedas.",
+        concept4Tag: "Segurança",
+        concept5Title: "Segurança criptográfica",
+        concept5Text: "Algoritmos matemáticos garantindo autenticidade de transações e prevenindo gasto duplo.",
+        concept5Tag: "Criptografia",
+        concept6Title: "Emissão controlada",
+        concept6Text: "Novas moedas são emitidas aos criadores de blocos como incentivo, assim como mineradores de ouro adicionam ouro à circulação. O limite de 21 milhões foi definido no software lançado em 2009.",
+        concept6Tag: "Economia",
+
+        // FAQ section
+        faqLabel: "FAQ",
+        faqTitle: "Perguntas frequentes",
+        faq1Q: "Quem escreveu o whitepaper do Bitcoin?",
+        faq1A: "O whitepaper é assinado por Satoshi Nakamoto, um pseudônimo. Satoshi anunciou o documento na Cryptography Mailing List em 31 de outubro de 2008, lançou o primeiro software do Bitcoin em janeiro de 2009 e parou de se comunicar publicamente em 2011. A identidade real por trás do nome nunca foi confirmada.",
+        faq2Q: "Qual é o tamanho do whitepaper do Bitcoin?",
+        faq2A: "O whitepaper tem nove páginas, cerca de 3.200 palavras, e está organizado em doze seções, além de um resumo e oito referências. Pode ser lido em menos de trinta minutos.",
+        faq3Q: "Que problema o whitepaper resolve?",
+        faq3A: "Ele resolve o problema do gasto duplo para o dinheiro digital sem um terceiro confiável. As transações recebem carimbo de tempo em uma cadeia de prova de trabalho, de modo que a cadeia mais longa se torna o histórico aceito enquanto nós honestos controlarem a maioria do poder de CPU.",
+        faq4Q: "O whitepaper menciona o limite de 21 milhões de bitcoins?",
+        faq4A: "Não. O documento explica que novas moedas são emitidas ao criador de cada bloco como incentivo, mas nunca estabelece uma oferta máxima fixa. O limite de 21 milhões e o cronograma de halving foram implementados no software do Bitcoin lançado em janeiro de 2009.",
+        faq5Q: "Onde baixar o PDF original do whitepaper do Bitcoin?",
+        faq5A: "Você pode baixar o PDF original em inglês (184 KB) diretamente nesta página. O mesmo arquivo está hospedado em bitcoin.org/bitcoin.pdf, onde Satoshi o publicou pela primeira vez.",
+        faq6Q: "O whitepaper do Bitcoin está disponível em português?",
+        faq6A: "O PDF desta página é a versão original em inglês. Este site oferece em português o resumo, o índice e os conceitos-chave do documento.",
+
+        // Quote section
+        satoshiQuote: "\"O que é necessário é um sistema de pagamento eletrônico baseado em prova criptográfica em vez de confiança, permitindo que duas partes interessadas realizem transações diretamente entre si sem a necessidade de um terceiro confiável.\"",
+        satoshiQuoteCite: "Satoshi Nakamoto, whitepaper do Bitcoin",
+
+        // Footer
+        footerTitle: "Whitepaper do Bitcoin",
+        footerText: "Documento original publicado por Satoshi Nakamoto em 31 de outubro de 2008",
+        footerCopyright: "O whitepaper do Bitcoin está disponível gratuitamente e pode ser redistribuído.",
+
+        // 404 page
+        notFoundTitle: "Página não encontrada",
+        notFoundText: "A página que você procura não existe.",
+        notFoundLink: "Voltar ao whitepaper do Bitcoin"
+    }
+};

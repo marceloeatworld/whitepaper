@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Whitepaper do Bitcoin em PDF - Satoshi Nakamoto</title>
+    <meta name="description" content="Leia e baixe o whitepaper original do Bitcoin (PDF, 9 páginas) de Satoshi Nakamoto, publicado em 31 de outubro de 2008. Resumo, índice, conceitos-chave e FAQ em português.">
+    <meta name="author" content="Satoshi Nakamoto">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://btcpaper.org/pt/">
+
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="en" href="https://btcpaper.org/">
+    <link rel="alternate" hreflang="fr" href="https://btcpaper.org/fr/">
+    <link rel="alternate" hreflang="pt" href="https://btcpaper.org/pt/">
+    <link rel="alternate" hreflang="x-default" href="https://btcpaper.org/">
+    <link rel="alternate" type="application/pdf" href="https://btcpaper.org/bitcoin.pdf" title="Bitcoin: A Peer-to-Peer Electronic Cash System (PDF)">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://btcpaper.org/pt/">
+    <meta property="og:title" content="Whitepaper do Bitcoin - Um sistema de dinheiro eletrônico ponto a ponto">
+    <meta property="og:description" content="Leia e baixe o whitepaper original do Bitcoin de Satoshi Nakamoto. O documento de 9 páginas que apresentou o dinheiro digital descentralizado ao mundo.">
+    <meta property="og:image" content="https://btcpaper.org/bitcoin-og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bitcoin: um sistema de dinheiro eletrônico ponto a ponto, whitepaper de Satoshi Nakamoto">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:site_name" content="BTC Paper">
+    <meta property="article:author" content="Satoshi Nakamoto">
+    <meta property="article:published_time" content="2008-10-31">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Whitepaper do Bitcoin - Um sistema de dinheiro eletrônico ponto a ponto">
+    <meta name="twitter:description" content="Leia e baixe o whitepaper original do Bitcoin de Satoshi Nakamoto. O documento de 9 páginas que apresentou o dinheiro digital descentralizado ao mundo.">
+    <meta name="twitter:image" content="https://btcpaper.org/bitcoin-og-image.png">
+    <meta name="twitter:image:alt" content="Bitcoin: um sistema de dinheiro eletrônico ponto a ponto, whitepaper de Satoshi Nakamoto">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#f7931a">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Structured Data - JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://btcpaper.org/#website",
+          "url": "https://btcpaper.org/",
+          "name": "BTC Paper",
+          "inLanguage": ["en", "fr", "pt"],
+          "publisher": { "@id": "https://btcpaper.org/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://btcpaper.org/#organization",
+          "name": "BTC Paper",
+          "url": "https://btcpaper.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://btcpaper.org/android-chrome-512x512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://btcpaper.org/pt/",
+          "url": "https://btcpaper.org/pt/",
+          "name": "Whitepaper do Bitcoin em PDF - Satoshi Nakamoto",
+          "description": "Leia e baixe o whitepaper original do Bitcoin (PDF, 9 páginas) de Satoshi Nakamoto, publicado em 31 de outubro de 2008. Resumo, índice, conceitos-chave e FAQ em português.",
+          "inLanguage": "pt",
+          "isPartOf": { "@id": "https://btcpaper.org/#website" },
+          "about": { "@id": "https://btcpaper.org/#whitepaper" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://btcpaper.org/bitcoin-og-image.png",
+            "width": 1200,
+            "height": 630
+          },
+          "breadcrumb": { "@id": "https://btcpaper.org/pt/#breadcrumb" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://btcpaper.org/pt/#breadcrumb",
+          "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Bitcoin Whitepaper",
+            "item": "https://btcpaper.org/pt/"
+          }]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://btcpaper.org/#whitepaper",
+          "headline": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "name": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "author": {
+            "@type": "Person",
+            "name": "Satoshi Nakamoto"
+          },
+          "datePublished": "2008-10-31",
+          "inLanguage": "en",
+          "abstract": "A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the main benefits are lost if a trusted third party is still required to prevent double-spending. We propose a solution to the double-spending problem using a peer-to-peer network. The network timestamps transactions by hashing them into an ongoing chain of hash-based proof-of-work, forming a record that cannot be changed without redoing the proof-of-work. The longest chain not only serves as proof of the sequence of events witnessed, but proof that it came from the largest pool of CPU power. As long as a majority of CPU power is controlled by nodes that are not cooperating to attack the network, they'll generate the longest chain and outpace attackers. The network itself requires minimal structure. Messages are broadcast on a best effort basis, and nodes can leave and rejoin the network at will, accepting the longest proof-of-work chain as proof of what happened while they were gone.",
+          "description": "A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution.",
+          "url": "https://btcpaper.org/bitcoin.pdf",
+          "sameAs": "https://bitcoin.org/bitcoin.pdf",
+          "encoding": {
+            "@type": "MediaObject",
+            "contentUrl": "https://btcpaper.org/bitcoin.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": "184 KB"
+          },
+          "numberOfPages": 9,
+          "pageStart": 1,
+          "pageEnd": 9,
+          "about": [
+            { "@type": "Thing", "name": "Bitcoin" },
+            { "@type": "Thing", "name": "Cryptocurrency" },
+            { "@type": "Thing", "name": "Blockchain" },
+            { "@type": "Thing", "name": "Proof of work" },
+            { "@type": "Thing", "name": "Peer-to-peer network" }
+          ],
+          "keywords": "bitcoin, whitepaper, satoshi nakamoto, peer-to-peer, electronic cash, proof-of-work, double-spending, blockchain",
+          "publisher": { "@id": "https://btcpaper.org/#organization" },
+          "mainEntityOfPage": { "@id": "https://btcpaper.org/" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://btcpaper.org/pt/#faq",
+          "inLanguage": "pt",
+          "mainEntity": [
+            { "@type": "Question", "name": "Quem escreveu o whitepaper do Bitcoin?", "acceptedAnswer": { "@type": "Answer", "text": "O whitepaper é assinado por Satoshi Nakamoto, um pseudônimo. Satoshi anunciou o documento na Cryptography Mailing List em 31 de outubro de 2008, lançou o primeiro software do Bitcoin em janeiro de 2009 e parou de se comunicar publicamente em 2011. A identidade real por trás do nome nunca foi confirmada." } },
+            { "@type": "Question", "name": "Qual é o tamanho do whitepaper do Bitcoin?", "acceptedAnswer": { "@type": "Answer", "text": "O whitepaper tem nove páginas, cerca de 3.200 palavras, e está organizado em doze seções, além de um resumo e oito referências. Pode ser lido em menos de trinta minutos." } },
+            { "@type": "Question", "name": "Que problema o whitepaper resolve?", "acceptedAnswer": { "@type": "Answer", "text": "Ele resolve o problema do gasto duplo para o dinheiro digital sem um terceiro confiável. As transações recebem carimbo de tempo em uma cadeia de prova de trabalho, de modo que a cadeia mais longa se torna o histórico aceito enquanto nós honestos controlarem a maioria do poder de CPU." } },
+            { "@type": "Question", "name": "O whitepaper menciona o limite de 21 milhões de bitcoins?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O documento explica que novas moedas são emitidas ao criador de cada bloco como incentivo, mas nunca estabelece uma oferta máxima fixa. O limite de 21 milhões e o cronograma de halving foram implementados no software do Bitcoin lançado em janeiro de 2009." } },
+            { "@type": "Question", "name": "Onde baixar o PDF original do whitepaper do Bitcoin?", "acceptedAnswer": { "@type": "Answer", "text": "Você pode baixar o PDF original em inglês (184 KB) diretamente nesta página. O mesmo arquivo está hospedado em bitcoin.org/bitcoin.pdf, onde Satoshi o publicou pela primeira vez." } },
+            { "@type": "Question", "name": "O whitepaper do Bitcoin está disponível em português?", "acceptedAnswer": { "@type": "Answer", "text": "O PDF desta página é a versão original em inglês. Este site oferece em português o resumo, o índice e os conceitos-chave do documento." } }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="background-pattern"></div>
+
+    <nav class="navbar" aria-label="Main">
+        <div class="container nav-container">
+            <a href="/pt/" class="logo" aria-label="Bitcoin Whitepaper home">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="16" cy="16" r="16" fill="#F7931A"/>
+                    <path d="M23.189 14.02c.314-2.096-1.283-3.223-3.465-3.975l.708-2.84-1.728-.43-.69 2.765c-.454-.113-.92-.22-1.385-.326l.695-2.783L15.596 6l-.708 2.839c-.376-.086-.746-.17-1.104-.26l.002-.009-2.384-.595-.46 1.846s1.283.294 1.256.312c.7.175.826.638.805 1.006l-.806 3.235c.048.012.11.03.18.057l-.183-.045-1.13 4.532c-.086.212-.303.531-.793.41.018.025-1.256-.313-1.256-.313l-.858 1.978 2.25.561c.418.105.828.215 1.231.318l-.715 2.872 1.727.43.708-2.84c.472.127.93.245 1.378.357l-.706 2.828 1.728.43.715-2.866c2.948.558 5.164.333 6.097-2.333.752-2.146-.037-3.385-1.588-4.192 1.13-.26 1.98-1.003 2.207-2.538zm-3.95 5.538c-.533 2.147-4.148.986-5.32.695l.95-3.805c1.172.293 4.929.872 4.37 3.11zm.535-5.569c-.487 1.953-3.495.96-4.47.717l.86-3.45c.975.243 4.118.696 3.61 2.733z" fill="white"/>
+                </svg>
+                <span>Whitepaper do Bitcoin</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#read" class="nav-link">Ler</a>
+                <a href="#concepts" class="nav-link">Conceitos-chave</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <div class="lang-toggle" role="navigation" aria-label="Language">
+                    <a class="lang-btn" href="/" hreflang="en" lang="en" data-lang="en">EN</a>
+                    <a class="lang-btn" href="/fr/" hreflang="fr" lang="fr" data-lang="fr">FR</a>
+                    <a class="lang-btn active" href="/pt/" hreflang="pt" lang="pt" data-lang="pt" aria-current="page">PT</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Documento original, 2008</div>
+                <h1 class="hero-title">Bitcoin: um sistema de dinheiro eletrônico ponto a ponto</h1>
+                <p class="hero-author">Por <span class="highlight">Satoshi Nakamoto</span></p>
+                <p class="hero-date"><time datetime="2008-10-31">31 de outubro de 2008</time></p>
+                <div class="hero-actions">
+                    <a href="#read" class="btn btn-primary">Ler agora</a>
+                    <a href="/bitcoin.pdf" download class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Baixar PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="intro-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Introdução</span>
+                    <h2>Sobre o whitepaper</h2>
+                </div>
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <p class="lead">O whitepaper do Bitcoin, publicado em 2008 pelo pseudônimo Satoshi Nakamoto, é o documento fundamental que introduziu a primeira criptomoeda descentralizada do mundo.</p>
+                        <p>Este artigo revolucionário apresenta um sistema de pagamento eletrônico baseado em prova criptográfica em vez de confiança em terceiros, permitindo que duas partes interessadas realizem transações diretamente sem a necessidade de um intermediário confiável.</p>
+                    </div>
+                    <div class="intro-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">Páginas</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="years-since">18</div>
+                            <div class="stat-label">Anos</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">&infin;</div>
+                            <div class="stat-label">Impacto</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="abstract" class="abstract-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Resumo</span>
+                    <h2>O resumo original</h2>
+                </div>
+                <blockquote class="abstract-quote">
+                    <p>Uma versão puramente ponto a ponto de dinheiro eletrônico permitiria que pagamentos online fossem enviados diretamente de uma parte para outra sem passar por uma instituição financeira. As assinaturas digitais fornecem parte da solução, mas os principais benefícios se perdem se um terceiro confiável ainda for necessário para evitar o gasto duplo. Propomos uma solução para o problema do gasto duplo usando uma rede ponto a ponto. A rede registra a data e hora das transações inserindo seus hashes em uma cadeia contínua de prova de trabalho baseada em hash, formando um registro que não pode ser alterado sem refazer a prova de trabalho. A cadeia mais longa serve não apenas como prova da sequência de eventos testemunhados, mas como prova de que veio do maior conjunto de poder de CPU. Enquanto a maioria do poder de CPU for controlada por nós que não cooperam para atacar a rede, eles gerarão a cadeia mais longa e superarão os atacantes. A rede em si requer uma estrutura mínima. As mensagens são transmitidas com base no melhor esforço, e os nós podem sair e voltar à rede à vontade, aceitando a cadeia de prova de trabalho mais longa como prova do que aconteceu enquanto estavam ausentes.</p>
+                    <cite>Satoshi Nakamoto, resumo do whitepaper do Bitcoin (tradução)</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <section id="contents" class="contents-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Índice</span>
+                    <h2>O que o whitepaper aborda</h2>
+                    <p class="section-intro">O documento tem nove páginas e está organizado em doze seções curtas. Veja o que cada uma explica.</p>
+                </div>
+                <ol class="contents-list">
+                    <li><h3>Introdução</h3><p>Por que o comércio na internet ainda depende de instituições financeiras confiáveis, e o custo dessa confiança.</p></li>
+                    <li><h3>Transações</h3><p>Uma moeda é definida como uma cadeia de assinaturas digitais. O problema do gasto duplo é apresentado.</p></li>
+                    <li><h3>Servidor de carimbo de tempo</h3><p>Calcular o hash de um bloco de itens e publicá-lo prova que os dados existiam naquele momento.</p></li>
+                    <li><h3>Prova de trabalho</h3><p>Uma prova de trabalho no estilo Hashcash torna os blocos caros de produzir e deixa a maioria do poder de CPU decidir.</p></li>
+                    <li><h3>Rede</h3><p>Os passos que cada nó segue para transmitir, validar e encadear transações em blocos.</p></li>
+                    <li><h3>Incentivo</h3><p>Novas moedas e taxas de transação recompensam o nó que cria um bloco, incentivando o comportamento honesto.</p></li>
+                    <li><h3>Recuperação de espaço em disco</h3><p>Transações gastas podem ser podadas com uma árvore de Merkle, mantendo os blocos antigos pequenos.</p></li>
+                    <li><h3>Verificação simplificada de pagamento</h3><p>Clientes leves podem verificar pagamentos mantendo apenas os cabeçalhos dos blocos.</p></li>
+                    <li><h3>Combinando e dividindo valor</h3><p>As transações têm várias entradas e saídas para que o valor possa ser dividido e combinado.</p></li>
+                    <li><h3>Privacidade</h3><p>As chaves públicas permanecem anônimas enquanto as transações são públicas, ao contrário do modelo bancário tradicional.</p></li>
+                    <li><h3>Cálculos</h3><p>A probabilidade de um atacante alcançar a cadeia honesta, que se mostra cair exponencialmente.</p></li>
+                    <li><h3>Conclusão</h3><p>Um sistema de transações eletrônicas sem depender de confiança, usando uma cadeia de prova de trabalho.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="read" class="pdf-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Documento</span>
+                    <h2>Ler o documento original</h2>
+                </div>
+                <div class="pdf-wrapper">
+                    <div class="pdf-toolbar">
+                        <div class="pdf-info">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            <span class="pdf-filename">bitcoin.pdf</span>
+                            <span class="pdf-size">184 KB</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <a href="/bitcoin.pdf" download class="tool-btn" title="Baixar o PDF" aria-label="Baixar o PDF">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="/bitcoin.pdf" target="_blank" rel="noopener" class="tool-btn" title="Abrir o PDF em uma nova aba" aria-label="Abrir o PDF em uma nova aba">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="pdf-viewer-container">
+                        <iframe
+                            src="/bitcoin.pdf"
+                            width="100%"
+                            height="900"
+                            loading="lazy"
+                            title="Bitcoin Whitepaper"
+                            class="pdf-iframe">
+                        </iframe>
+                        <div class="pdf-fallback">
+                            <p>Não consegue visualizar o PDF? <a href="/bitcoin.pdf" target="_blank" rel="noopener">Abra-o diretamente</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="concepts" class="concepts-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Ideias fundamentais</span>
+                    <h2>Conceitos-chave</h2>
+                </div>
+                <div class="concepts-grid">
+                    <div class="concept-card">
+                        <div class="concept-number">01</div>
+                        <h3>Descentralização</h3>
+                        <p>Uma rede distribuída sem autoridade central, mantida por pares em todo o mundo através de consenso.</p>
+                        <div class="concept-footer"><span class="concept-tag">Rede</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">02</div>
+                        <h3>Blockchain</h3>
+                        <p>Uma cadeia imutável de blocos de transações, protegida por prova de trabalho criptográfica.</p>
+                        <div class="concept-footer"><span class="concept-tag">Estrutura de dados</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">03</div>
+                        <h3>Transações P2P</h3>
+                        <p>Transferências diretas de valor entre usuários sem intermediários ou terceiros confiáveis.</p>
+                        <div class="concept-footer"><span class="concept-tag">Sistema de pagamento</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">04</div>
+                        <h3>Prova de trabalho</h3>
+                        <p>Mecanismo de consenso intensivo em energia onde mineradores competem usando poder computacional para proteger a rede e criar novas moedas.</p>
+                        <div class="concept-footer"><span class="concept-tag">Segurança</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">05</div>
+                        <h3>Segurança criptográfica</h3>
+                        <p>Algoritmos matemáticos garantindo autenticidade de transações e prevenindo gasto duplo.</p>
+                        <div class="concept-footer"><span class="concept-tag">Criptografia</span></div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-number">06</div>
+                        <h3>Emissão controlada</h3>
+                        <p>Novas moedas são emitidas aos criadores de blocos como incentivo, assim como mineradores de ouro adicionam ouro à circulação. O limite de 21 milhões foi definido no software lançado em 2009.</p>
+                        <div class="concept-footer"><span class="concept-tag">Economia</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="history" class="history-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Contexto histórico</span>
+                    <h2>Uma visão de mais de um século</h2>
+                </div>
+                <div class="history-content">
+                    <div class="history-text">
+                        <h3>A visão profética de Henry Ford</h3>
+                        <p class="history-lead">Há mais de 100 anos, Henry Ford previu que uma "moeda energética" substituiria o ouro e impediria guerras. Essa visão agora se materializou como Bitcoin.</p>
+                        <p>Em um artigo de 1921 no New York Tribune, Ford propôs uma ideia revolucionária: uma moeda lastreada em energia em vez de ouro. Ele imaginou um sistema monetário onde a unidade de troca seria baseada na constante universal de energia, tornando impossível para qualquer nação controlar ou manipular.</p>
+                        <blockquote class="ford-quote">
+                            <p>"Sob o sistema de moeda energética, o padrão seria uma certa quantidade de energia despendida por uma hora que seria igual a um dólar. É simplesmente uma questão de pensar e calcular em termos diferentes daqueles estabelecidos para nós pelo grupo bancário internacional."</p>
+                            <cite>Henry Ford, 1921</cite>
+                        </blockquote>
+                        <p>Ford acreditava que este sistema eliminaria o poder dos banqueiros de controlar a oferta monetária mundial e preveniria guerras travadas por reservas de ouro. Sua visão foi notavelmente premonitória do mecanismo de prova de trabalho do Bitcoin, onde a energia computacional protege a rede e cria nova moeda.</p>
+                        <div class="history-connection">
+                            <h4>A conexão Bitcoin</h4>
+                            <p>O Bitcoin realiza a visão de Ford através de seu processo de mineração por prova de trabalho, onde a energia elétrica é literalmente convertida em moeda digital. Os mineradores gastam energia real (eletricidade) para resolver quebra-cabeças criptográficos, protegendo a rede e criando novos bitcoins. Isso cria uma ligação direta e mensurável entre gasto de energia e valor monetário, exatamente como Ford imaginou há um século.</p>
+                        </div>
+                    </div>
+                    <div class="history-image">
+                        <figure class="image-wrapper">
+                            <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&amp;r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">
+                                <img src="/ford_energy.webp" width="512" height="713" alt="Primeira página do New York Tribune de 4 de dezembro de 1921: Ford substituiria o ouro por uma moeda baseada em energia" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption class="image-caption">
+                                <p><strong>New York Tribune, 4 de dezembro de 1921</strong></p>
+                                <p>"Ford substituiria o ouro por uma moeda baseada em energia"</p>
+                                <p class="source-link">
+                                    <a href="https://www.loc.gov/resource/sn83030214/1921-12-04/ed-1/?sp=1&amp;r=-0.593,-0.022,2.187,1.38,0" target="_blank" rel="noopener noreferrer">Ver original na Biblioteca do Congresso &rarr;</a>
+                                </p>
+                            </figcaption>
+                        </figure>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">1921</div>
+                                <div class="timeline-desc">Ford propõe moeda energética</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2008</div>
+                                <div class="timeline-desc">Whitepaper do Bitcoin publicado</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2009</div>
+                                <div class="timeline-desc">Rede Bitcoin lançada</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">FAQ</span>
+                    <h2>Perguntas frequentes</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary><h3>Quem escreveu o whitepaper do Bitcoin?</h3></summary>
+                        <p>O whitepaper é assinado por Satoshi Nakamoto, um pseudônimo. Satoshi anunciou o documento na Cryptography Mailing List em 31 de outubro de 2008, lançou o primeiro software do Bitcoin em janeiro de 2009 e parou de se comunicar publicamente em 2011. A identidade real por trás do nome nunca foi confirmada.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Qual é o tamanho do whitepaper do Bitcoin?</h3></summary>
+                        <p>O whitepaper tem nove páginas, cerca de 3.200 palavras, e está organizado em doze seções, além de um resumo e oito referências. Pode ser lido em menos de trinta minutos.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Que problema o whitepaper resolve?</h3></summary>
+                        <p>Ele resolve o problema do gasto duplo para o dinheiro digital sem um terceiro confiável. As transações recebem carimbo de tempo em uma cadeia de prova de trabalho, de modo que a cadeia mais longa se torna o histórico aceito enquanto nós honestos controlarem a maioria do poder de CPU.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>O whitepaper menciona o limite de 21 milhões de bitcoins?</h3></summary>
+                        <p>Não. O documento explica que novas moedas são emitidas ao criador de cada bloco como incentivo, mas nunca estabelece uma oferta máxima fixa. O limite de 21 milhões e o cronograma de halving foram implementados no software do Bitcoin lançado em janeiro de 2009.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Onde baixar o PDF original do whitepaper do Bitcoin?</h3></summary>
+                        <p>Você pode baixar o PDF original em inglês (184 KB) diretamente nesta página. O mesmo arquivo está hospedado em bitcoin.org/bitcoin.pdf, onde Satoshi o publicou pela primeira vez.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>O whitepaper do Bitcoin está disponível em português?</h3></summary>
+                        <p>O PDF desta página é a versão original em inglês. Este site oferece em português o resumo, o índice e os conceitos-chave do documento.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <blockquote class="bitcoin-quote">
+                    <p>"O que é necessário é um sistema de pagamento eletrônico baseado em prova criptográfica em vez de confiança, permitindo que duas partes interessadas realizem transações diretamente entre si sem a necessidade de um terceiro confiável."</p>
+                    <cite>Satoshi Nakamoto, whitepaper do Bitcoin</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Whitepaper do Bitcoin</h3>
+                    <p>Documento original publicado por Satoshi Nakamoto em 31 de outubro de 2008</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">Bitcoin.org</a>
+                    <a href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener">GitHub</a>
+                    <a href="/bitcoin.pdf" download>Baixar PDF</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>O whitepaper do Bitcoin está disponível gratuitamente e pode ser redistribuído.</p>
+                <p class="footer-langs"><a href="/" hreflang="en">English</a> &middot; <a href="/fr/" hreflang="fr">Français</a> &middot; <a href="/pt/" hreflang="pt">Português</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+</body>
+</html>
